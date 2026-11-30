@@ -35,6 +35,11 @@ You can also download the wheel from the [releases](https://github.com/overdev/r
 ```
 $ pip install path/to/raylib_py-6.2.0-py3-none-any.whl
 ```
+On Debian 14 or above, you can install it via apt:
+
+```
+$ sudo apt install python3-raylib
+```
 
 ## How to use:
 
